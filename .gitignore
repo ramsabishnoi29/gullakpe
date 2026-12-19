@@ -1,21 +1,43 @@
-# the composer package lock file and install directory
-# Commit your application's lock file http://getcomposer.org/doc/01-basic-usage.md#composer-lock-the-lock-file
-# You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file
-# /composer.lock
-/fuel/vendor
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/framework/phpstan
+/storage/framework/rector
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+error.txt
+admin-panel-client-notes
 
-# the fuelphp document
-/docs/
+# ── Figma design source file ──────────────────────────────────────────────────
+gullak\ pe\ figfile.fig.zip
+gullak pe figfile.fig.zip
 
-# you may install these packages with `oil package`.
-# http://fuelphp.com/docs/packages/oil/package.html
-# /fuel/packages/auth/
-# /fuel/packages/email/
-# /fuel/packages/oil/
-# /fuel/packages/orm/
-# /fuel/packages/parser/
+# ── Figma scratch extraction scripts (created by AI agents, not source code) ──
+/storage/extract_figma.py
+/storage/list_all_frames.cjs
+/storage/dump_all_auth_screens.cjs
+/storage/inspect_auth_flow.cjs
+/storage/print_screens.py
+/storage/auth_screens_dump.json
+/storage/figma_extracted/
 
-# dynamically generated files
-/fuel/app/logs/*/*/*
-/fuel/app/cache/*/*
-/fuel/app/config/crypt.php
+# ── Vite-generated font copies in public/build (reproduced by `npm run build`) ─
+/public/build/assets/Poppins-*.ttf
